@@ -1069,7 +1069,6 @@ class IMPORT_IMAGE_OT_to_plane(Operator, AddObjectHelper, ImportHelper):
         material.use_nodes = True
 
         material.blend_method = self.blend_method
-        material.shadow_method = self.shadow_method
 
         material.use_backface_culling = self.use_backface_culling
         material.show_transparent_back = self.show_transparent_back
